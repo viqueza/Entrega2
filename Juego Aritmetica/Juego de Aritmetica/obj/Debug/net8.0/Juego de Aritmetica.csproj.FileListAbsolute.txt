@@ -1,0 +1,14 @@
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.AssemblyInfoInputs.cache
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.AssemblyInfo.cs
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.csproj.CoreCompileInputs.cache
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\bin\Debug\net8.0\Juego de Aritmetica.exe
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\bin\Debug\net8.0\Juego de Aritmetica.deps.json
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\bin\Debug\net8.0\Juego de Aritmetica.runtimeconfig.json
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\bin\Debug\net8.0\Juego de Aritmetica.dll
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\bin\Debug\net8.0\Juego de Aritmetica.pdb
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.dll
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\refint\Juego de Aritmetica.dll
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.pdb
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\Juego de Aritmetica.genruntimeconfig.cache
+C:\Users\Vanessa\Desktop\Tarea 2 Progra 2\Juego Aritmetica\Juego de Aritmetica\obj\Debug\net8.0\ref\Juego de Aritmetica.dll
